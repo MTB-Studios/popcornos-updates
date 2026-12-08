@@ -1,0 +1,20 @@
+Architectures: amd64
+Codename: trixie
+Components: main
+Date: Wed, 09 Dec 2026 02:13:20 +0000
+Description: PopcornOS updates
+Label: PopcornOS
+Origin: PopcornOS
+Suite: trixie
+MD5Sum:
+ 22bdbffc288eb126ace9a8d8f1e27bd6             1781 main/binary-amd64/Packages
+ 0259ef0361f6998665592e7bcb58b19c             1041 main/binary-amd64/Packages.gz
+SHA1:
+ 3fdd7d60c0f556dbebf8feb129a238082cf4b8ba             1781 main/binary-amd64/Packages
+ b8d86f5bc04fd3a3cae475554279202621185349             1041 main/binary-amd64/Packages.gz
+SHA256:
+ a5132a461bf9b5a248b9af388273783e94a2987879ffdb0115b5e68b81397b7f             1781 main/binary-amd64/Packages
+ 3baaaa58980aca1419761fdeab2aeb0d9e63a708706f7ce830d3a0746ef6c5cb             1041 main/binary-amd64/Packages.gz
+SHA512:
+ 39be208fb31b08891c50855c690f7074e5f1eb5324fe384feac1bd9e2347217c2e7d2d3d216f9fddf1568861df2ba7c86f3df2b973ab324601b6f1450ab2b033             1781 main/binary-amd64/Packages
+ 382182396e58201cfc41da4a2408a62b15f06f5589a9c3d88106f7521e071e0caae8b59a7c5c29065f63521fd063e7480bf88334227104d04079a1a854666475             1041 main/binary-amd64/Packages.gz

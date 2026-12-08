@@ -1,0 +1,38 @@
+Package: instadrop
+Architecture: all
+Version: 1.0.0+popcorn1
+Priority: optional
+Section: admin
+Maintainer: PopcornOS <popcorn@localhost>
+Depends: python3 (>= 3.11), python3-gi, python3-gi-cairo, python3-cairo, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.5), adwaita-icon-theme, pkexec, apt, dpkg, file, desktop-file-utils, xdg-user-dirs
+Recommends: gir1.2-webkit-6.0, libarchive-tools, 7zip, unzip, binutils, git, flatpak
+Suggests: apt-file
+Filename: pool/main/instadrop_1.0.0+popcorn1_all.deb
+Size: 229380
+MD5sum: a9fc4dd2bca969ce12f27713708feee9
+SHA1: 4040042710f06286f5ee96023f45a33bae3b70ce
+SHA256: 8e0ffa42f7b7b6b25f2529313432479b86aa424f710faba43ffe724f5fa7360c
+SHA512: 357942e835eb36f525bec9ae0b72ff806b775fe0b172e68fb534e7ae99515ad78e444d26b8904072621b373e80e77b93653291a8d235a734a729e3aa9dc2f414
+Description: Drop a Linux package on it and it installs
+ Instadrop is the PopcornOS package manager. It installs .deb packages with
+ apt (dependencies included), AppImages, archives, Flatpaks, install scripts,
+ links and pasted terminal commands, with one password-free prompt, helper
+ agents that fix missing dependencies, and an undo for what an install changed.
+
+Package: popcorn-os
+Architecture: amd64
+Version: 0.1.0
+Priority: optional
+Section: x11
+Maintainer: popcorn
+Installed-Size: 8608
+Depends: libgtk-layer-shell0, grim, wl-clipboard, libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/main/popcorn-os_0.1.0_amd64.deb
+Size: 4091514
+MD5sum: bedb9db7b896c39f3cdf47a059a534cf
+SHA1: 9c58b0744948ea091d0340001126c294d31f4fb6
+SHA256: 3f205469b9d472e68c3f72f6fafd6f0d826c8a59fa6560ae6f6d3c8b62160836
+SHA512: da09922bc5e457ec174707f3d9d75e42d77d04ce58b37c3adf741b4ddab55f33b5f5908786fd5e284a286adfa9c02ff05ff46a8a61a1e0f2f00b216f80b13664
+Description: The PopcornOS desktop shell
+ (none)
+
