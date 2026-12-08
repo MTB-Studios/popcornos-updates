@@ -40,6 +40,45 @@ Description: Drop a Linux package on it and it installs
  links and pasted terminal commands, with one password-free prompt, helper
  agents that fix missing dependencies, and an undo for what an install changed.
 
+Package: instadrop
+Architecture: all
+Version: 1.0.0+popcorn3
+Priority: optional
+Section: admin
+Maintainer: PopcornOS <popcorn@localhost>
+Depends: python3 (>= 3.11), python3-gi, python3-gi-cairo, python3-cairo, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.5), adwaita-icon-theme, pkexec, apt, dpkg, file, desktop-file-utils, xdg-user-dirs
+Recommends: gir1.2-webkit-6.0, libarchive-tools, 7zip, unzip, binutils, git, flatpak
+Suggests: apt-file
+Filename: pool/main/instadrop_1.0.0+popcorn3_all.deb
+Size: 235884
+MD5sum: 38559fdb285bc99ceef1ec8c0e5a8268
+SHA1: ea926dd9de81faaad6a985b27e700f2f1a529dd4
+SHA256: 99de1de99ff3599184b9ef7bda458a4e7bc39033d66683df3748fee0c084e075
+SHA512: 348661d0e4bf2858fd8491716ffdeac3118210fa181b667542ba4b3a73795dc674e6a9c5a98635a4feafd5f7493ea415ce655c05ad29e7be5481b70a6996283f
+Description: Drop a Linux package on it and it installs
+ Instadrop is the PopcornOS package manager. It installs .deb packages with
+ apt (dependencies included), AppImages, archives, Flatpaks, install scripts,
+ links and pasted terminal commands, with one password-free prompt, helper
+ agents that fix missing dependencies, and an undo for what an install changed.
+
+Package: popcorn-base
+Architecture: all
+Version: 1.0.0+base1
+Priority: optional
+Section: misc
+Maintainer: PopcornOS <MTB-Studios@users.noreply.github.com>
+Depends: python3, systemd
+Filename: pool/main/popcorn-base_1.0.0+base1_all.deb
+Size: 19968
+MD5sum: b477ec30cd595498b8026fa88302f87d
+SHA1: cbddf7178fbaabb310e6813af2aaa02e66e428ab
+SHA256: af5b139a1098e201570d18212434fca63934a2374dfe52acfb7e9b005a29aacc
+SHA512: a9a500ec447dd1d1d4c167d22f5ec6572feb96fea44a94e2fd79127add22de3753eb67214d9b20a2acdb6dc305bd06678285d2a0ce0962ceda04449bb3efc3b9
+Description: PopcornOS's own scripts and settings
+ The keys for volume and brightness, the session start, the Wi-Fi and power
+ tuning, diagnostics, the PopcornOS update repository and its key, and the
+ defaults for new accounts - kept up to date over the air.
+
 Package: popcorn-os
 Architecture: amd64
 Version: 0.1.0+build2
@@ -54,6 +93,23 @@ MD5sum: 467e2d5fa7ec7ce8deae61b3d7cca22b
 SHA1: eb2f99bc2e14fdb47011ce6a63effadee4d19041
 SHA256: b22a40ec743965bbe0e614053b8d2d69a07a125534cc9b37d10ad2326456d875
 SHA512: 447477d0754f53078d48e8466b6aca70d4606e7efcb161c304561f8c3903d122945b1c61d2f87f77f0618a823dd1ff8c188c834cc9a6838e68697f7d2a069474
+Description: The PopcornOS desktop shell
+ (none)
+
+Package: popcorn-os
+Architecture: amd64
+Version: 0.1.0+build3
+Priority: optional
+Section: x11
+Maintainer: popcorn
+Installed-Size: 8611
+Depends: libgtk-layer-shell0, grim, wl-clipboard, libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/main/popcorn-os_0.1.0+build3_amd64.deb
+Size: 3263332
+MD5sum: 3f8b337afc0aa2aa0844f12a41ff779d
+SHA1: a46f501fa5e288fcbcc201ec32195c3576f490f8
+SHA256: 49fb0ed6ac0f5f44839683f2241b9183fd05b76f6bd86ccbfa098725edaba179
+SHA512: ee92ac551b9dfdafacf7d6bb20a28a5959eb10339d066f3ce8a22af873ef66e5f620a6356b85e505d1423ec216b8ce28fac722dd7c613f7e37a384d4450d5397
 Description: The PopcornOS desktop shell
  (none)
 
