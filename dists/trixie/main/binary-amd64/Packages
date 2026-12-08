@@ -19,6 +19,44 @@ Description: Drop a Linux package on it and it installs
  links and pasted terminal commands, with one password-free prompt, helper
  agents that fix missing dependencies, and an undo for what an install changed.
 
+Package: instadrop
+Architecture: all
+Version: 1.0.0+popcorn2
+Priority: optional
+Section: admin
+Maintainer: PopcornOS <popcorn@localhost>
+Depends: python3 (>= 3.11), python3-gi, python3-gi-cairo, python3-cairo, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.5), adwaita-icon-theme, pkexec, apt, dpkg, file, desktop-file-utils, xdg-user-dirs
+Recommends: gir1.2-webkit-6.0, libarchive-tools, 7zip, unzip, binutils, git, flatpak
+Suggests: apt-file
+Filename: pool/main/instadrop_1.0.0+popcorn2_all.deb
+Size: 235944
+MD5sum: bee9bbaccde7a086fe969471a571dde5
+SHA1: 907660d2113bd1f0efe4740fb253a81fb7edd66c
+SHA256: 026fae900d1f9ab6afa8dbd1c9e50ef0d9b3c9a9e31aeed658561c500892df1c
+SHA512: b871282d0b84d9569f379f254af13acaae83a80d039874b2eef5c08a55524f1076a03a0574ab07af40321b432dc28f6447e588661cc9f2246ba998799fea879f
+Description: Drop a Linux package on it and it installs
+ Instadrop is the PopcornOS package manager. It installs .deb packages with
+ apt (dependencies included), AppImages, archives, Flatpaks, install scripts,
+ links and pasted terminal commands, with one password-free prompt, helper
+ agents that fix missing dependencies, and an undo for what an install changed.
+
+Package: popcorn-os
+Architecture: amd64
+Version: 0.1.0+build2
+Priority: optional
+Section: x11
+Maintainer: popcorn
+Installed-Size: 8611
+Depends: libgtk-layer-shell0, grim, wl-clipboard, libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/main/popcorn-os_0.1.0+build2_amd64.deb
+Size: 3264464
+MD5sum: 467e2d5fa7ec7ce8deae61b3d7cca22b
+SHA1: eb2f99bc2e14fdb47011ce6a63effadee4d19041
+SHA256: b22a40ec743965bbe0e614053b8d2d69a07a125534cc9b37d10ad2326456d875
+SHA512: 447477d0754f53078d48e8466b6aca70d4606e7efcb161c304561f8c3903d122945b1c61d2f87f77f0618a823dd1ff8c188c834cc9a6838e68697f7d2a069474
+Description: The PopcornOS desktop shell
+ (none)
+
 Package: popcorn-os
 Architecture: amd64
 Version: 0.1.0
