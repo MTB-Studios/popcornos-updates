@@ -4,31 +4,31 @@ Hash: SHA512
 Architectures: amd64
 Codename: trixie
 Components: main
-Date: Wed, 09 Dec 2026 06:05:40 +0000
+Date: Wed, 09 Dec 2026 07:07:45 +0000
 Description: PopcornOS updates
 Label: PopcornOS
 Origin: PopcornOS
 Suite: trixie
 MD5Sum:
- cf33ede4a107ac8e8a52c253eb2d10af             1483 Release
- 53b5315279d75e24eda6e73082d70741             7867 main/binary-amd64/Packages
- 90ceef8f3e8a5ec7e99ad9c46b39f55c             2606 main/binary-amd64/Packages.gz
+ c7d9fd6016aac02f7efa16df7baed5b5             1483 Release
+ fc0f496e63a2d4987209d399c64bdd65             7898 main/binary-amd64/Packages
+ 60baa630c0bfac883565f66040d2da74             2626 main/binary-amd64/Packages.gz
 SHA1:
- 2abeb9609f56bf913ab3beb4e7bc30ad53809ca2             1483 Release
- 9080133994dcdaae13eb2232ebbd9ecd9b56e59f             7867 main/binary-amd64/Packages
- 6e87c17053cae198d6f8c847502a29ca05f39fd6             2606 main/binary-amd64/Packages.gz
+ 27d527ce3bae69c99ebe2613413039895b1ca45f             1483 Release
+ f8a55fe88380dc3d614f4525e1d3b733201f7809             7898 main/binary-amd64/Packages
+ d932335ead0f0d9ce74ed266de595540c6f86897             2626 main/binary-amd64/Packages.gz
 SHA256:
- b7b30df2d37bb62384c693ac4b392e6f66c10a67e8f8739e7bfd34d3babb4173             1483 Release
- b8020499c4fddc68f1ac1d0608aaa363c9e3f2ad82ca0175dadc829432808d8e             7867 main/binary-amd64/Packages
- 9cf51040f78df3dddbe9e9c5cc8d5011662ca12226c5772c044a588ec8bfe043             2606 main/binary-amd64/Packages.gz
+ 92e95c9f24a2dc0bb41fe37447f6a13a6f6f53013b27b9793adf50582fe17308             1483 Release
+ 7a3a925e7c4e5f55711c7b23667fb8beb2dbcff35ae0587652be727cc8dcc99d             7898 main/binary-amd64/Packages
+ c13842e41220122b42e75cc555a57e07d6f89e1c9d071917c7fd63802d4b68e9             2626 main/binary-amd64/Packages.gz
 SHA512:
- 4a857205243472081ac7c0acdcf1c50d3ae6ba8e565cfce2e7cc616f25cf33b26ca441d902024a2836e21f6ba70ee8bbd472aa216fd57c37d1c7b2f02e6c504b             1483 Release
- 65e1285ed2019a9fbcf5e1393668fa0f8f6eb1648f6a37f64f2c173c5d2334249b111ba713a5dffd80fe669c4347e3fc296912b145600adb8f18ad3f91fbacfc             7867 main/binary-amd64/Packages
- 0782c0cfba8b1dbbd22ea49778a0d123029d5b233a7b85a2b007bab3a8e6de876642ff2842b0d93ce7c688c7005a3cbfe8993690dc9f226308ae842c9e22188a             2606 main/binary-amd64/Packages.gz
+ 1c369c6f2654d0fcc10dabce38de9b923922e2be0d71dc29df2eae9e12a64b05b6bb2c45397e9c6498975855259b44710a101f7163bc81c0e6b67423792c7be4             1483 Release
+ 301c50841944584869eb417baa8781511390dcb15d7ffae4a4a7113e5ba47accdcb697af68fd9f75d8c4be814f3f41e5bb5f89de1be6ab3a258cd19cc1ef7ca5             7898 main/binary-amd64/Packages
+ 83408dee41aa240a0348d4346961152f0240b5472e055d7b4da67ea9788c20522762efe3204574b7c7ddb6c3c1c52e8591bb35c69a05b83fc0f1b3e3eb57e337             2626 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQFSXrQaBBRvYS/SE0GXyz4DtzV/QUCaxjvtAAKCRAGXyz4DtzV
-/ejDAP9VrItD3c+X7zyTEDwfEnbGlDq/WrhWuNEjp6DbRB4mnwEAuYqaMl7+6ZSM
-wZEvVSgz05YSsZ9uhr2AFif/BYTaSwI=
-=9v0b
+iHUEARYKAB0WIQQFSXrQaBBRvYS/SE0GXyz4DtzV/QUCaxj+QQAKCRAGXyz4DtzV
+/YAMAQDBMFgHrsfo9qyZ1DnC130tFHGMemeinIKdEozNBr2yKQEAjdpMDoTfNj8k
+SgTmU3Z7Lk2LnhdgJWnjjQsViKp6AQY=
+=j60C
 -----END PGP SIGNATURE-----
