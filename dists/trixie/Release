@@ -1,24 +1,24 @@
 Architectures: amd64
 Codename: trixie
 Components: main
-Date: Wed, 09 Dec 2026 23:08:36 +0000
+Date: Wed, 09 Dec 2026 23:39:17 +0000
 Description: PopcornOS updates
 Label: PopcornOS
 Origin: PopcornOS
 Suite: trixie
 MD5Sum:
- 3da66bfd6204ee58873833922b610520             1483 Release
- 314fcc49725d0f614bd7387537d40531            13409 main/binary-amd64/Packages
- 64db39f390c556489195151a09723f6e             4778 main/binary-amd64/Packages.gz
+ 1f576733937b2bd137ccb0d4fcbffbac             1483 Release
+ 8c5ad79a5d1aae42d85d77d170142c29            13461 main/binary-amd64/Packages
+ 5b3e2aead0fef59b959e67a1c6e91ec2             4770 main/binary-amd64/Packages.gz
 SHA1:
- 8d24201dd65b2ca91119bb52dad48c04a115aa7b             1483 Release
- 7e93db8bf131f2bb2a5ef667ecc240cbb75a7494            13409 main/binary-amd64/Packages
- 692b47d1595e04d53668793fd98706d55c73337b             4778 main/binary-amd64/Packages.gz
+ ce2307b42d038af9d2a0b10afc167148baadecf2             1483 Release
+ e011e4a17e54c8cb3c9276485f732edd80494793            13461 main/binary-amd64/Packages
+ e6590691d3aaa0805284769d521d00c429df30ab             4770 main/binary-amd64/Packages.gz
 SHA256:
- 8a12ff1842373d58094760af5797f3b9b9790502da065883f6d90a7b6f533e1a             1483 Release
- eb8fbfa9a0e4b298e002f005a067757aefa6b1c586b5c9f29d16515720711ca3            13409 main/binary-amd64/Packages
- 9c2fadc0bb7ec01a3d91a9a6172c1a6871c9410c37f35e11242fed5001124aed             4778 main/binary-amd64/Packages.gz
+ f3538bc7156ca20ca31e2374d7fd81c201604cdbb48824b1146f6f1bfdae8ae2             1483 Release
+ a7c4b9011382ce7d4850db9db96f1e78325b167bba09032cdd09681c0be241f0            13461 main/binary-amd64/Packages
+ 020b9188124cd693f9f68ab0cb3eb3d111b611ad33a0a27ea2cf446545c83d83             4770 main/binary-amd64/Packages.gz
 SHA512:
- fede288582b308af6c33e4f92f52a504b94f6fe8034a704fb146931e577e879fc1f28ed40ef4330186d2a4b9ff9de2064adf0456b1ad8cdbba56f02ec53c31bf             1483 Release
- 06c12556320c78c1aaac6709e239e9e06ebe9566a0b02d18686d5a43971f2cece7f9e06b14464028368aa7c43b7017294b5a71830831e6bc758d240e3aa26786            13409 main/binary-amd64/Packages
- 9167514862b7278a7e01c0228dde40a00ede05e22f3cd89a602389875fad6b8671444044e55f8a0a67d111e3db1ccb4a22d1559568eafee94e425c49570324d6             4778 main/binary-amd64/Packages.gz
+ cd93fb90ba385900edf64abe4c3a9666e719f11fadbf94fe6603656d8d0a0f963f24bda7b947b3c9bbcfb07973fec122a462d166bb46930f7c2c1e3190bd5d3b             1483 Release
+ 284b09d17bec3d4a9bc2e7eba3fa45aea82eb48ab1a123fe9a28fa985de8bba922ef43ca5595725ef0f26f02040a1f24f6bc0087c2a28dbe8783963df4141e11            13461 main/binary-amd64/Packages
+ 3f87ae2ca5407fd358d70fd6cbce5b363838b706eb9e321bb01706cc037207f2fadcd23f07c21252e32c9eceabc3361ca4460e6a08bf0633223e391b8a9e4e3f             4770 main/binary-amd64/Packages.gz
