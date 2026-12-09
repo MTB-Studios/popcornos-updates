@@ -42,19 +42,19 @@ Description: Drop a Linux package on it and it installs
 
 Package: instadrop
 Architecture: all
-Version: 1.0.0+popcorn7
+Version: 1.0.0+popcorn14
 Priority: optional
 Section: admin
 Maintainer: PopcornOS <popcorn@localhost>
 Depends: python3 (>= 3.11), python3-gi, python3-gi-cairo, python3-cairo, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.5), adwaita-icon-theme, pkexec, apt, dpkg, file, desktop-file-utils, xdg-user-dirs
 Recommends: gir1.2-webkit-6.0, libarchive-tools, 7zip, unzip, binutils, git, flatpak
 Suggests: apt-file
-Filename: pool/main/instadrop_1.0.0+popcorn7_all.deb
-Size: 237392
-MD5sum: dfaeec4fe9f65abe81bf415ed2ff1843
-SHA1: a58803f2300451f84205574ed3ab8f2dedcf8bf6
-SHA256: fd20d5f30f19749f4affe55b0c2a57995746d75520d469eed76a0a1ec43d7f71
-SHA512: f55104e65e2edf338ae8c36e961ff605284cc6878294cb3608d0f8b4e36348b5251e4f2961106951671af57e521560c3d3163d326170bee2c4dd2ef9be3f517f
+Filename: pool/main/instadrop_1.0.0+popcorn14_all.deb
+Size: 240608
+MD5sum: fb8414640c909362e10e580ec9554557
+SHA1: 3caf8dc4a2e022a04ed44798e00ad1d79ebfa85e
+SHA256: b1504287a1eb3edc5e135ddc35ed3ac51c8f78053cf5a30a77a7bd7cea3b0ca5
+SHA512: 4874b70fbaf2f41338265563e3197dddbc7181f84f99d5c673580734b816551c14d9828b810e235bf9cc273d4cf28e67c93cdf90ac1d1aa717348322cb48df48
 Description: Drop a Linux package on it and it installs
  Instadrop is the PopcornOS package manager. It installs .deb packages with
  apt (dependencies included), AppImages, archives, Flatpaks, install scripts,
@@ -99,17 +99,17 @@ Description: PopcornOS's own scripts and settings
 
 Package: popcorn-base
 Architecture: all
-Version: 1.0.0+base8
+Version: 1.0.0+base18
 Priority: optional
 Section: misc
 Maintainer: PopcornOS <MTB-Studios@users.noreply.github.com>
-Depends: python3, systemd, mate-polkit
-Filename: pool/main/popcorn-base_1.0.0+base8_all.deb
-Size: 22808
-MD5sum: f1d48e6f523a73860120e80fa2946177
-SHA1: 0f97ce373ef8868c8e6eb29275e3217e66917b79
-SHA256: 48003d58ae8f41a63a0245e0f89c6d3d82c9a4ad6feec92d0ae49b805f0311ea
-SHA512: 90b82c14e95ac6c8e7d725af29e600836c39064ffda6d286957273c8330b400f09a07a6a005dd1befd0e0d392064775967a05bc3b5ebab32502e3cd4a591209d
+Depends: python3, systemd, mate-polkit, appstream, systemd-timesyncd, python3-hivex
+Filename: pool/main/popcorn-base_1.0.0+base18_all.deb
+Size: 28698
+MD5sum: e7c9993d9f379133461eed130ce0e84a
+SHA1: 068bb0c2c694bb24ceee3043ec7adf060f48c110
+SHA256: 1947bcedfaa9501eebef879eadf5696f9f768650ff7e0c3354ca3d60d0a67b5a
+SHA512: 5ccbbc42528c41ac50fc82f07f5b00f16f64fb1c03e3a02fb1b46e1b15d527f36657f0c67e90da2eb40bda27d1e3183920dfe288fb7c4e78e3205d2481517229
 Description: PopcornOS's own scripts and settings
  The keys for volume and brightness, the session start, the Wi-Fi and power
  tuning, diagnostics, the PopcornOS update repository and its key, and the
@@ -151,18 +151,18 @@ Description: The PopcornOS desktop shell
 
 Package: popcorn-os
 Architecture: amd64
-Version: 0.1.0+build8
+Version: 0.1.0+build16
 Priority: optional
 Section: x11
 Maintainer: popcorn
-Installed-Size: 8615
+Installed-Size: 8830
 Depends: libgtk-layer-shell0, grim, wl-clipboard, libwebkit2gtk-4.1-0, libgtk-3-0, popcorn-base
-Filename: pool/main/popcorn-os_0.1.0+build8_amd64.deb
-Size: 3260960
-MD5sum: e441d8240198d02aae7c1aa37b6f1523
-SHA1: 9b680a605f705e68688388072906933c2b978a56
-SHA256: b7ccc695e3c85a8bc322ecd12960a0bde035566edc66e7cc65cfd44f20bc930a
-SHA512: 1175404751855c3383e5e6d9a569a0354179aae956448edbe44e23c44598523e4339ebc134d555de0cf776a3d29b61da271c858ab07e9d962f346c2db6ef5a2f
+Filename: pool/main/popcorn-os_0.1.0+build16_amd64.deb
+Size: 3344256
+MD5sum: 47f8fdcd8edc2f7f24900878e9decbc4
+SHA1: dd4ce993f2bc38de66ab9ffb37366f4627267ddb
+SHA256: b147116572c0cfc65f91575b483f3c3f2a4cfb2ccecd9ad15a37b77a0e6882b6
+SHA512: a6ae9c74c3d9f98a4fe3e07a38ca73567c59de7c591550b65a6c65ce54f5acd0902b6dca6a42f3440f4a497789c462ea4305d70f687fa4caa270d57057b9179b
 Description: The PopcornOS desktop shell
  (none)
 
