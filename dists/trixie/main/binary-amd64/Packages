@@ -1,26 +1,5 @@
 Package: instadrop
 Architecture: all
-Version: 1.0.0+popcorn12
-Priority: optional
-Section: admin
-Maintainer: PopcornOS <popcorn@localhost>
-Depends: python3 (>= 3.11), python3-gi, python3-gi-cairo, python3-cairo, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.5), adwaita-icon-theme, pkexec, apt, dpkg, file, desktop-file-utils, xdg-user-dirs
-Recommends: gir1.2-webkit-6.0, libarchive-tools, 7zip, unzip, binutils, git, flatpak
-Suggests: apt-file
-Filename: pool/main/instadrop_1.0.0+popcorn12_all.deb
-Size: 239668
-MD5sum: 4c5919b45099a87cceb86b8c78542930
-SHA1: 786ee580ba07e5ef0a174d018e702b658af14485
-SHA256: 3994a2a05e22e1a03d71ec277cad4222f7e1e4bd7830bbeebf7d24bf89d8200d
-SHA512: 8076117674f04f4be123676353081e4762a8afa8154c3886eaf3f955b6824b4057d25cd707ff42802dd19c92703003f423bffdf73b07576debd2db4da7a0516b
-Description: Drop a Linux package on it and it installs
- Instadrop is the PopcornOS package manager. It installs .deb packages with
- apt (dependencies included), AppImages, archives, Flatpaks, install scripts,
- links and pasted terminal commands, with one password-free prompt, helper
- agents that fix missing dependencies, and an undo for what an install changed.
-
-Package: instadrop
-Architecture: all
 Version: 1.0.0+popcorn13
 Priority: optional
 Section: admin
@@ -61,23 +40,58 @@ Description: Drop a Linux package on it and it installs
  links and pasted terminal commands, with one password-free prompt, helper
  agents that fix missing dependencies, and an undo for what an install changed.
 
-Package: popcorn-base
+Package: instadrop
 Architecture: all
-Version: 1.0.0+base13
+Version: 1.0.0+popcorn15
 Priority: optional
-Section: misc
-Maintainer: PopcornOS <MTB-Studios@users.noreply.github.com>
-Depends: python3, systemd, mate-polkit, appstream
-Filename: pool/main/popcorn-base_1.0.0+base13_all.deb
-Size: 23306
-MD5sum: 191e4c34c9b9ffd73b2e112a5b39b0da
-SHA1: 210f7e7a8658ed95cc7d4e054d60650190922a04
-SHA256: c613533000dacc610a209853e0620787d6fb3837578e68459f0ec720b56918ea
-SHA512: 20b64df33a64cbb7e44c3ad7118bdc22d4fe0a6e7400b7e1737ba6d51e9b5f849f2d654ea72d2dfc5d93b412f897abc1ca905d81ca70ae81f9733dd1b72c0a4d
-Description: PopcornOS's own scripts and settings
- The keys for volume and brightness, the session start, the Wi-Fi and power
- tuning, diagnostics, the PopcornOS update repository and its key, and the
- defaults for new accounts - kept up to date over the air.
+Section: admin
+Maintainer: PopcornOS <popcorn@localhost>
+Depends: python3 (>= 3.11), python3-gi, python3-gi-cairo, python3-cairo, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.5), adwaita-icon-theme, pkexec, apt, dpkg, file, desktop-file-utils, xdg-user-dirs
+Recommends: gir1.2-webkit-6.0, libarchive-tools, 7zip, unzip, binutils, git, flatpak
+Suggests: apt-file
+Filename: pool/main/instadrop_1.0.0+popcorn15_all.deb
+Size: 241316
+MD5sum: 66d5b298be734972ceb8910b3ac616e4
+SHA1: 7b47a553d516d6b36dc3929123d6ee668fb751b1
+SHA256: c4d47dbedc3d4da5d9d5f1bc81d229864be2debd174e50ad7fae9205b023cef0
+SHA512: ec21ec23aeacd7008ef3f92c3713151ac536103510e15873001a78306a49e9b15a8169488f99ab1ce3de5fb9a4bfdfdc916c7dc653754c62250576d1e8c077ce
+Description: Drop a Linux package on it and it installs
+ Instadrop is the PopcornOS package manager. It installs .deb packages with
+ apt (dependencies included), AppImages, archives, Flatpaks, install scripts,
+ links and pasted terminal commands, with one password-free prompt, helper
+ agents that fix missing dependencies, and an undo for what an install changed.
+
+Package: libgbinder
+Architecture: amd64
+Version: 1.1.45
+Priority: optional
+Section: libs
+Maintainer: Slava Monich <slava.monich@jolla.com>
+Installed-Size: 171
+Depends: libglibutil (>= 1.0.52), libc6 (>= 2.34), libglib2.0-0t64 (>= 2.32.0)
+Filename: pool/main/libgbinder_1.1.45_amd64.deb
+Size: 55540
+MD5sum: 813bd3c076b217bc7b3d81e92b98a491
+SHA1: 8817533655fa648d2202c343957bbee85895ec8c
+SHA256: 0cf804b2074389e0d0ef4b99e22dd1e6e366a29fbfe67abad7e62de4b99b6ec4
+SHA512: e883534635d3334843557e0ae5272cf73ce8ee9092dc8fd174f583d2ddda39cd0449cc3d921e06dbf6917c9817c79a08941565f9783fafa2275c2e92c96f25c4
+Description: Binder client library
+
+Package: libglibutil
+Architecture: amd64
+Version: 1.0.80
+Priority: optional
+Section: libs
+Maintainer: Slava Monich <slava.monich@jolla.com>
+Installed-Size: 96
+Depends: libc6 (>= 2.14), libglib2.0-0t64 (>= 2.32.0)
+Filename: pool/main/libglibutil_1.0.80_amd64.deb
+Size: 28660
+MD5sum: f565df01633951a96da90f151cf3a0dc
+SHA1: d57d27a1022c8969ef8459ce770bf1c774ad804b
+SHA256: b2cc1466cf836bec1c542602d6fe4778c7aee9f4ef014699cdd7145d321f869f
+SHA512: 9c825decb934669819f9d8ddad0da58a080008f4d06601a83c1f32b3c2120c56ef6001c938489ca8e554322ed176104250ce9d2f9e2bc38564cb44cb1f84ba0a
+Description: Library of glib utilities
 
 Package: popcorn-base
 Architecture: all
@@ -115,22 +129,23 @@ Description: PopcornOS's own scripts and settings
  tuning, diagnostics, the PopcornOS update repository and its key, and the
  defaults for new accounts - kept up to date over the air.
 
-Package: popcorn-os
-Architecture: amd64
-Version: 0.1.0+build14
+Package: popcorn-base
+Architecture: all
+Version: 1.0.0+base21
 Priority: optional
-Section: x11
-Maintainer: popcorn
-Installed-Size: 8666
-Depends: libgtk-layer-shell0, grim, wl-clipboard, libwebkit2gtk-4.1-0, libgtk-3-0, popcorn-base
-Filename: pool/main/popcorn-os_0.1.0+build14_amd64.deb
-Size: 3292012
-MD5sum: 3ee063b6a6dd5cab1ebf0c5973b629ce
-SHA1: 1ee8694c79577fa2240d756392e432e2c064f51f
-SHA256: 239c670122c345f1abeb6c050054df236cf57c6fcc0c60b82b1c995d9ac16d4a
-SHA512: a926bf44c53b120ff26d25a57a1428e960b949583a426c7f5e14126cd7eb2e7fdc73a1b68046149c75d058074892b058b81003c1509035d48a1db3d8b15369b7
-Description: The PopcornOS desktop shell
- (none)
+Section: misc
+Maintainer: PopcornOS <MTB-Studios@users.noreply.github.com>
+Depends: python3, systemd, mate-polkit, appstream, systemd-timesyncd, python3-hivex, waydroid (>= 1.6.3), python3-pyclip
+Filename: pool/main/popcorn-base_1.0.0+base21_all.deb
+Size: 29198
+MD5sum: 30ce9e40dc2b53f16a11cf247565d5cc
+SHA1: fc155d67d9b1a16eb7cb14303e42ca3daf6b3e6b
+SHA256: 83ff8d6ed3bdf68bb84c1a635901646144b57687d5fdec24cb2e61b464ff9f28
+SHA512: 899d02411084ba6505b3eda8fd94eb3059b6dd20bc07db35469b7edfde7004e8e54fb79370d2257f64661ee69245421c260801596bac2a0e113d3aa7c0454b71
+Description: PopcornOS's own scripts and settings
+ The keys for volume and brightness, the session start, the Wi-Fi and power
+ tuning, diagnostics, the PopcornOS update repository and its key, and the
+ defaults for new accounts - kept up to date over the air.
 
 Package: popcorn-os
 Architecture: amd64
@@ -165,4 +180,76 @@ SHA256: a33b0a9ad0e79e01a34c460085f40349dd5104b15827e7e2cc0ffa10c330e4bf
 SHA512: 72e53f9e10eedc5d040970755620c82f70c20e5ed06724f4e96e586522468539c6a760f5bcb90b9014ad0fff598dcec0a09181036f16df7fd7591a03755c25c0
 Description: The PopcornOS desktop shell
  (none)
+
+Package: popcorn-os
+Architecture: amd64
+Version: 0.1.0+build24
+Priority: optional
+Section: x11
+Maintainer: popcorn
+Installed-Size: 9034
+Depends: libgtk-layer-shell0, libgtk-session-lock0, grim, wl-clipboard, libwebkit2gtk-4.1-0, libgtk-3-0, popcorn-base
+Filename: pool/main/popcorn-os_0.1.0+build24_amd64.deb
+Size: 3430850
+MD5sum: ffee7a3aca58cfe1a2cbff923c743437
+SHA1: d9f4c7e3adaf0115f95f2fb21b0edad90390f292
+SHA256: 67410d6fbb69aa8d461a526f21ee4a47114b4629ed1b4f3bee4960d6e0769ef8
+SHA512: d13fc4b6a1e89d8269a40a5a30335e9f1637d5245a1efbcd93bde94e5bdae680008970c8a9f1fa0d2f7b3fbb0a6bf88168471809f1db2924ca334016135582cf
+Description: The PopcornOS desktop shell
+ (none)
+
+Package: python3-gbinder
+Architecture: amd64
+Version: 1.3.1
+Priority: optional
+Section: python
+Source: gbinder-python
+Maintainer: Eugenio Paolantonio (g7) <me@medesimo.eu>
+Installed-Size: 529
+Depends: libc6 (>= 2.14), libgbinder (>= 1.1.20), python3 (<< 3.14), python3 (>= 3.13~)
+Filename: pool/main/python3-gbinder_1.3.1_amd64.deb
+Size: 143736
+MD5sum: 9f93df9ed8dd2248161e893ed3e19497
+SHA1: 49920057d037e8d8530a494c994016eabc71c57d
+SHA256: cab83169e60946c5069836581bdff72d45af1521fb0e190783cd194ecbb858cd
+SHA512: edc2ed9b79ee8e10e768f978029c1b7e67e92c9c84746c5c70c48e0a7cc6b682158527b84b342d5177bd7e0d71b845b56482450eb1ccc3fb88f4a81a61bd16b8
+Description: Cython extension module for C++ gbinder functions
+ This package contains a cython extension module for gbinder,
+ allowing to call gbinder from Python scripts.
+
+Package: python3-pyclip
+Architecture: all
+Version: 0.7.0-1popcorn1
+Priority: optional
+Section: python
+Maintainer: PopcornOS <MTB-Studios@users.noreply.github.com>
+Depends: python3, wl-clipboard | xclip
+Filename: pool/main/python3-pyclip_0.7.0-1popcorn1_all.deb
+Size: 11296
+MD5sum: 4f21b1b9c0c68f5466eaf0ffeeb086eb
+SHA1: a6ddfd47832365ef7fcedb3a0dc0661321643a3d
+SHA256: ead73c4c4b4de1235b5d11dcb4ec81aaeb8656edc3a4310645e4e531f8fab652
+SHA512: 93eb9a6e4de2ddadf31d32847407d42a8df87f5f56dda4cbabd280c9166b4194ba66f8fa9578f4972e85524387bebfc5dd39f8b68ce075ce3a1080948a7e8aa1
+Description: cross-platform clipboard for Python
+ Used by Waydroid (PopDroid) to share the clipboard between Android apps and
+ the desktop. Through wl-copy/wl-paste on Wayland.
+
+Package: waydroid
+Architecture: all
+Version: 1.6.3
+Priority: optional
+Section: misc
+Maintainer: Erfan Abdi <erfangplus@gmail.com>
+Installed-Size: 481
+Depends: python3:any, lxc, python3-gbinder, python3-gi, gir1.2-gtk-3.0, python3-dbus, dbus, polkitd | policykit-1, pipewire-pulse | pulseaudio, iptables
+Recommends: ca-certificates
+Filename: pool/main/waydroid_1.6.3_all.deb
+Size: 229616
+MD5sum: 838132aacde2c7b642ab1e04e6a321f3
+SHA1: bfe2d4bd65f9e81e8020520695147b7fbea539f8
+SHA256: 1c68f4d4d1452c694aa35498eb946f5379ba76bfd4312f9f77fa510209398037
+SHA512: 321197ddd852def9ab574ec011f99fc12359ee41ee951d2f0a7ccf46610c22a0d8ad7ad057c379cc8809d2a27326ab19df42476332ee23be5ce722575d74fbd6
+Description: Android™ application support
+ waydroid allows running a separate Android™ environment
+ confined to a LXC container.
 
