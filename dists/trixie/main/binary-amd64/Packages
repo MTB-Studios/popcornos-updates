@@ -117,23 +117,6 @@ Description: PopcornOS's own scripts and settings
 
 Package: popcorn-os
 Architecture: amd64
-Version: 0.1.0+build5
-Priority: optional
-Section: x11
-Maintainer: popcorn
-Installed-Size: 8611
-Depends: libgtk-layer-shell0, grim, wl-clipboard, libwebkit2gtk-4.1-0, libgtk-3-0
-Filename: pool/main/popcorn-os_0.1.0+build5_amd64.deb
-Size: 3262616
-MD5sum: 5b9ff4e146709aa0c2d9d9d6063dfd56
-SHA1: 59513ac512ae3a46d35a947323d4b0f4e65e09b4
-SHA256: 6b12beb37f8207fc1bfc440183f0458815bc7b73149d7912da7d9a56bcf615a5
-SHA512: 252edd65c8db4d45fd481d670f151099886cd13cd241eda35c89dbd1a4a028cf9fc3891d79853affd8228e20f877d26628cc7a42b5fcea36b6841814fa8eb6c9
-Description: The PopcornOS desktop shell
- (none)
-
-Package: popcorn-os
-Architecture: amd64
 Version: 0.1.0+build6
 Priority: optional
 Section: x11
@@ -163,6 +146,23 @@ MD5sum: f1408fe6b7195aeac9913d4f12a8e82d
 SHA1: d1bc7d69c3294eb008e8b8363ef307ab934fbaa0
 SHA256: 374f0091eb91c2b5d880c46f6e61a895bdacdba3cc544ca29f63d795f1290c39
 SHA512: 5e54d701ef08b0b38ab389abffd053f50286f83eebc53c1bab21f876914326a6e52e80ce43182ef987a602c683dc7451d41705ac146e59e473a535ed9b50f1d2
+Description: The PopcornOS desktop shell
+ (none)
+
+Package: popcorn-os
+Architecture: amd64
+Version: 0.1.0+build8
+Priority: optional
+Section: x11
+Maintainer: popcorn
+Installed-Size: 8615
+Depends: libgtk-layer-shell0, grim, wl-clipboard, libwebkit2gtk-4.1-0, libgtk-3-0, popcorn-base
+Filename: pool/main/popcorn-os_0.1.0+build8_amd64.deb
+Size: 3260960
+MD5sum: e441d8240198d02aae7c1aa37b6f1523
+SHA1: 9b680a605f705e68688388072906933c2b978a56
+SHA256: b7ccc695e3c85a8bc322ecd12960a0bde035566edc66e7cc65cfd44f20bc930a
+SHA512: 1175404751855c3383e5e6d9a569a0354179aae956448edbe44e23c44598523e4339ebc134d555de0cf776a3d29b61da271c858ab07e9d962f346c2db6ef5a2f
 Description: The PopcornOS desktop shell
  (none)
 
