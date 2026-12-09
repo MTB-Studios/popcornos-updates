@@ -63,24 +63,6 @@ Description: Drop a Linux package on it and it installs
 
 Package: popcorn-base
 Architecture: all
-Version: 1.0.0+base5
-Priority: optional
-Section: misc
-Maintainer: PopcornOS <MTB-Studios@users.noreply.github.com>
-Depends: python3, systemd, mate-polkit
-Filename: pool/main/popcorn-base_1.0.0+base5_all.deb
-Size: 21938
-MD5sum: 5d89c86bfac42c4bfd4f0ce29828cd68
-SHA1: 9627027b6fb9e3f523b4031060a2a816805f4434
-SHA256: 1901dcc7098cec87ba5634b8ce11dab7a143e7d5d4935322d4554edc65a702bf
-SHA512: 3f64cf689580cbcbf7afd80bbcb268cb783f2dade10633d39bf70fd41a272404d3209aab8961d0e69bee06bb0439f403ea92f2ccbd9cd53956a13fdc67538ee4
-Description: PopcornOS's own scripts and settings
- The keys for volume and brightness, the session start, the Wi-Fi and power
- tuning, diagnostics, the PopcornOS update repository and its key, and the
- defaults for new accounts - kept up to date over the air.
-
-Package: popcorn-base
-Architecture: all
 Version: 1.0.0+base6
 Priority: optional
 Section: misc
@@ -110,6 +92,24 @@ MD5sum: 063b8ff0d0d04008a9a53b693957bdc9
 SHA1: 5590a1284495b2ab53f6e2d02f7623a13b770ac4
 SHA256: bf5f458e33e35571a32f1e914bb3f4cf5893983219dc42ce0cca2f85ca39f5e0
 SHA512: 8ceafd1eab36018b00e78dca6a480127e67b420c31660c6d2c3c8ae6837e55f2f8332392389527951088836cd5959985071316fcc338bf77681b4bd2c220c6f6
+Description: PopcornOS's own scripts and settings
+ The keys for volume and brightness, the session start, the Wi-Fi and power
+ tuning, diagnostics, the PopcornOS update repository and its key, and the
+ defaults for new accounts - kept up to date over the air.
+
+Package: popcorn-base
+Architecture: all
+Version: 1.0.0+base8
+Priority: optional
+Section: misc
+Maintainer: PopcornOS <MTB-Studios@users.noreply.github.com>
+Depends: python3, systemd, mate-polkit
+Filename: pool/main/popcorn-base_1.0.0+base8_all.deb
+Size: 22808
+MD5sum: f1d48e6f523a73860120e80fa2946177
+SHA1: 0f97ce373ef8868c8e6eb29275e3217e66917b79
+SHA256: 48003d58ae8f41a63a0245e0f89c6d3d82c9a4ad6feec92d0ae49b805f0311ea
+SHA512: 90b82c14e95ac6c8e7d725af29e600836c39064ffda6d286957273c8330b400f09a07a6a005dd1befd0e0d392064775967a05bc3b5ebab32502e3cd4a591209d
 Description: PopcornOS's own scripts and settings
  The keys for volume and brightness, the session start, the Wi-Fi and power
  tuning, diagnostics, the PopcornOS update repository and its key, and the
