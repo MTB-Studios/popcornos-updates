@@ -1,26 +1,5 @@
 Package: instadrop
 Architecture: all
-Version: 1.0.0+popcorn13
-Priority: optional
-Section: admin
-Maintainer: PopcornOS <popcorn@localhost>
-Depends: python3 (>= 3.11), python3-gi, python3-gi-cairo, python3-cairo, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.5), adwaita-icon-theme, pkexec, apt, dpkg, file, desktop-file-utils, xdg-user-dirs
-Recommends: gir1.2-webkit-6.0, libarchive-tools, 7zip, unzip, binutils, git, flatpak
-Suggests: apt-file
-Filename: pool/main/instadrop_1.0.0+popcorn13_all.deb
-Size: 240640
-MD5sum: 3e580816c220a85b99c48ec3462ab89e
-SHA1: 708d9501325631cd498e931a05dbfe0b9f8f1d39
-SHA256: 396d8f7f8e53a3235e4c726954fdf581100d54c4a402ae43323dc8ecf5aa77e4
-SHA512: 3a9fb786865a9610188a46fc8e2f0f8ae0c7a5d545a5d71ceb94e6b6e528b6dd1fcbb8e18345d58d6d5a8601b12a87fd2de5b28576ce5c74dc8f757e998bc409
-Description: Drop a Linux package on it and it installs
- Instadrop is the PopcornOS package manager. It installs .deb packages with
- apt (dependencies included), AppImages, archives, Flatpaks, install scripts,
- links and pasted terminal commands, with one password-free prompt, helper
- agents that fix missing dependencies, and an undo for what an install changed.
-
-Package: instadrop
-Architecture: all
 Version: 1.0.0+popcorn14
 Priority: optional
 Section: admin
@@ -61,6 +40,27 @@ Description: Drop a Linux package on it and it installs
  links and pasted terminal commands, with one password-free prompt, helper
  agents that fix missing dependencies, and an undo for what an install changed.
 
+Package: instadrop
+Architecture: all
+Version: 1.0.0+popcorn17
+Priority: optional
+Section: admin
+Maintainer: PopcornOS <popcorn@localhost>
+Depends: python3 (>= 3.11), python3-gi, python3-gi-cairo, python3-cairo, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.5), adwaita-icon-theme, pkexec, apt, dpkg, file, desktop-file-utils, xdg-user-dirs
+Recommends: gir1.2-webkit-6.0, libarchive-tools, 7zip, unzip, binutils, git, flatpak
+Suggests: apt-file
+Filename: pool/main/instadrop_1.0.0+popcorn17_all.deb
+Size: 241564
+MD5sum: 2b8dcd871be7b1606221b20c740d7baa
+SHA1: ddb688c3bd8f93eab1d382cf299ff1ac77cf45f3
+SHA256: b00cc909d14591540e4db61dc23027e401ae01587bc3ed3b1734c7fbf40b0891
+SHA512: 464ea65afaa53ab3dee0a55211dd69fd675377fa7710571baf53055b7d199fcf8d33a6f82f8aea83169fabef83e956c39469fa99c89b43c0e65a22f1fb6a6927
+Description: Drop a Linux package on it and it installs
+ Instadrop is the PopcornOS package manager. It installs .deb packages with
+ apt (dependencies included), AppImages, archives, Flatpaks, install scripts,
+ links and pasted terminal commands, with one password-free prompt, helper
+ agents that fix missing dependencies, and an undo for what an install changed.
+
 Package: libgbinder
 Architecture: amd64
 Version: 1.1.45
@@ -92,24 +92,6 @@ SHA1: d57d27a1022c8969ef8459ce770bf1c774ad804b
 SHA256: b2cc1466cf836bec1c542602d6fe4778c7aee9f4ef014699cdd7145d321f869f
 SHA512: 9c825decb934669819f9d8ddad0da58a080008f4d06601a83c1f32b3c2120c56ef6001c938489ca8e554322ed176104250ce9d2f9e2bc38564cb44cb1f84ba0a
 Description: Library of glib utilities
-
-Package: popcorn-base
-Architecture: all
-Version: 1.0.0+base16
-Priority: optional
-Section: misc
-Maintainer: PopcornOS <MTB-Studios@users.noreply.github.com>
-Depends: python3, systemd, mate-polkit, appstream, systemd-timesyncd, python3-hivex
-Filename: pool/main/popcorn-base_1.0.0+base16_all.deb
-Size: 28420
-MD5sum: 70096d635446225cae3f8a67858fcfb0
-SHA1: 076add35b3e825910ddf95a550f3ffbe4725f3d4
-SHA256: ea582ad6216ec0c5c603802f9d2208b7fff41d105d1b991e123c675533a2ecca
-SHA512: ad41522bcc68d15346d4171e1e08afabecd71970e2e3be5c91ae3b8f77d95861caa3307eb0862ac7be65f69704f9d981d88e8e2c09d3d83412c492973a34d31f
-Description: PopcornOS's own scripts and settings
- The keys for volume and brightness, the session start, the Wi-Fi and power
- tuning, diagnostics, the PopcornOS update repository and its key, and the
- defaults for new accounts - kept up to date over the air.
 
 Package: popcorn-base
 Architecture: all
@@ -147,22 +129,23 @@ Description: PopcornOS's own scripts and settings
  tuning, diagnostics, the PopcornOS update repository and its key, and the
  defaults for new accounts - kept up to date over the air.
 
-Package: popcorn-os
-Architecture: amd64
-Version: 0.1.0+build16
+Package: popcorn-base
+Architecture: all
+Version: 1.0.0+base27
 Priority: optional
-Section: x11
-Maintainer: popcorn
-Installed-Size: 8830
-Depends: libgtk-layer-shell0, grim, wl-clipboard, libwebkit2gtk-4.1-0, libgtk-3-0, popcorn-base
-Filename: pool/main/popcorn-os_0.1.0+build16_amd64.deb
-Size: 3344256
-MD5sum: 47f8fdcd8edc2f7f24900878e9decbc4
-SHA1: dd4ce993f2bc38de66ab9ffb37366f4627267ddb
-SHA256: b147116572c0cfc65f91575b483f3c3f2a4cfb2ccecd9ad15a37b77a0e6882b6
-SHA512: a6ae9c74c3d9f98a4fe3e07a38ca73567c59de7c591550b65a6c65ce54f5acd0902b6dca6a42f3440f4a497789c462ea4305d70f687fa4caa270d57057b9179b
-Description: The PopcornOS desktop shell
- (none)
+Section: misc
+Maintainer: PopcornOS <MTB-Studios@users.noreply.github.com>
+Depends: python3, systemd, mate-polkit, appstream, systemd-timesyncd, python3-hivex, waydroid (>= 1.6.3), python3-pyclip, popdroid-home
+Filename: pool/main/popcorn-base_1.0.0+base27_all.deb
+Size: 31654
+MD5sum: 3612cee094af5176c865ccf7ffec07be
+SHA1: 8db9eb35cf968f0db9cb2750fbc04fee01462b45
+SHA256: d4af72076ff9fe16664a225083e6ed97fc7b962c8dce5210908c941fbe2ba85b
+SHA512: 0f9e856842579b5fbb02d372c915d19d1dce9351d0020280ae99bb25652b8f1ed708f94aae10abe1e8d6a13da2a8812b86a49a045e04239c9142bdb548fbc1af
+Description: PopcornOS's own scripts and settings
+ The keys for volume and brightness, the session start, the Wi-Fi and power
+ tuning, diagnostics, the PopcornOS update repository and its key, and the
+ defaults for new accounts - kept up to date over the air.
 
 Package: popcorn-os
 Architecture: amd64
@@ -197,6 +180,40 @@ SHA256: 67410d6fbb69aa8d461a526f21ee4a47114b4629ed1b4f3bee4960d6e0769ef8
 SHA512: d13fc4b6a1e89d8269a40a5a30335e9f1637d5245a1efbcd93bde94e5bdae680008970c8a9f1fa0d2f7b3fbb0a6bf88168471809f1db2924ca334016135582cf
 Description: The PopcornOS desktop shell
  (none)
+
+Package: popcorn-os
+Architecture: amd64
+Version: 0.1.0+build27
+Priority: optional
+Section: x11
+Maintainer: popcorn
+Installed-Size: 9069
+Depends: libgtk-layer-shell0, libgtk-session-lock0, grim, wl-clipboard, libwebkit2gtk-4.1-0, libgtk-3-0, popcorn-base
+Filename: pool/main/popcorn-os_0.1.0+build27_amd64.deb
+Size: 3436080
+MD5sum: 74263c54613592bb1bdc1fce291bdc22
+SHA1: 448308278fdcea05e8e989027e0131c1e3fd4f73
+SHA256: 79c58806c654c7f482038d746076cf9f70447b2da49e4442a41a4d8fb9e049f2
+SHA512: a1dac7882cff2deb8070e12359b5b6847e4046f5191c41316da89adb13fa5ffde531f38f8b5088e98f9fba6815f47cc117e36e3de3cfffa6931fe56f6e09d57c
+Description: The PopcornOS desktop shell
+ (none)
+
+Package: popdroid-home
+Architecture: all
+Version: 1.0.0
+Priority: optional
+Section: misc
+Maintainer: PopcornOS <MTB-Studios@users.noreply.github.com>
+Depends: waydroid (>= 1.6.3-1popcorn4)
+Filename: pool/main/popdroid-home_1.0.0_all.deb
+Size: 5814
+MD5sum: 8213d0c40ca003da22ccc9d73ea4c5c6
+SHA1: 6ba3e1db38f7d16e95db7f46f90bc4eebf107f90
+SHA256: 4ddf543993b52fd8a7512049678f973a51615503aa1362f32e0e6716f96260a7
+SHA512: 84d4f44ca53197680b8bb064ed0cbcb7006801237f3827f7085db2f60ab5bb34d38df5e44d819219727dd6235651f0485ca81a8e755f8769f8c9e394ffe85eb9
+Description: PopDroid's Android home screen: the PopcornOS desktop
+ Takes Android's home role without showing anything, so Android's own
+ launcher never runs and Android apps live on the PopcornOS desktop.
 
 Package: python3-gbinder
 Architecture: amd64
@@ -233,6 +250,25 @@ SHA512: 93eb9a6e4de2ddadf31d32847407d42a8df87f5f56dda4cbabd280c9166b4194ba66f8fa
 Description: cross-platform clipboard for Python
  Used by Waydroid (PopDroid) to share the clipboard between Android apps and
  the desktop. Through wl-copy/wl-paste on Wayland.
+
+Package: waydroid
+Architecture: all
+Version: 1.6.3-1popcorn4
+Priority: optional
+Section: misc
+Maintainer: Erfan Abdi <erfangplus@gmail.com>
+Installed-Size: 481
+Depends: python3:any, lxc, python3-gbinder, python3-gi, gir1.2-gtk-3.0, python3-dbus, dbus, polkitd | policykit-1, pipewire-pulse | pulseaudio, iptables
+Recommends: ca-certificates
+Filename: pool/main/waydroid_1.6.3-1popcorn4_all.deb
+Size: 230024
+MD5sum: 4d12935a2fd6a39333b8f6816398a6ab
+SHA1: e104203631de03fc26db79bd04ec1f93ebb83164
+SHA256: 38c83e80d90c6c83a02e8947232a68ece9a4b62e3120a071e8a5f0d976947d2f
+SHA512: 744021ea4bd9e87c46e9eabfbb91a47fd9812281f8b1bf7c0fefa688fd988ab5a87f20c3145687d2e517101bfa7047738a171cb4441067b1e8417dc5cd7ba436
+Description: Android™ application support
+ waydroid allows running a separate Android™ environment
+ confined to a LXC container.
 
 Package: waydroid
 Architecture: all
