@@ -97,6 +97,24 @@ Description: PopcornOS's own scripts and settings
  tuning, diagnostics, the PopcornOS update repository and its key, and the
  defaults for new accounts - kept up to date over the air.
 
+Package: popcorn-base
+Architecture: all
+Version: 1.0.0+base3
+Priority: optional
+Section: misc
+Maintainer: PopcornOS <MTB-Studios@users.noreply.github.com>
+Depends: python3, systemd
+Filename: pool/main/popcorn-base_1.0.0+base3_all.deb
+Size: 19996
+MD5sum: 9abf3b2fb12e64c63b74f538d01c3323
+SHA1: d05e92042eb1f826c6ecf84740295e62cb112bf6
+SHA256: ac59aab9a86c54bd76cece16114577169def05f043065669be0074b6608c3cd8
+SHA512: 6f4c60984f374d8f1669c1583465ae8c07de4896a8f64b7af78950205e7be56231f8e0ace42b44aa05e4b20b2006dd071f25b66d3a3e42ee81c28046a2546ae1
+Description: PopcornOS's own scripts and settings
+ The keys for volume and brightness, the session start, the Wi-Fi and power
+ tuning, diagnostics, the PopcornOS update repository and its key, and the
+ defaults for new accounts - kept up to date over the air.
+
 Package: popcorn-os
 Architecture: amd64
 Version: 0.1.0+build2
