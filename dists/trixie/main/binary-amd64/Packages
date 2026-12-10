@@ -95,24 +95,6 @@ Description: Library of glib utilities
 
 Package: popcorn-base
 Architecture: all
-Version: 1.0.0+base30
-Priority: optional
-Section: misc
-Maintainer: PopcornOS <MTB-Studios@users.noreply.github.com>
-Depends: python3, systemd, mate-polkit, appstream, systemd-timesyncd, python3-hivex, waydroid (>= 1.6.3), python3-pyclip, popdroid-home
-Filename: pool/main/popcorn-base_1.0.0+base30_all.deb
-Size: 32080
-MD5sum: 55a318aa204d3301a4085630b5e5a454
-SHA1: 0c240d1d060a7bb95b4c65fa49ff93f838cd9702
-SHA256: 056db3fb2491f40477a6371d0a6aa12a3dc53718f4f3eec74b7e8063f62a8e30
-SHA512: 6c7b28926fa3b24ffcd3558651dc7e51e32765f61ba10eada9f613bdb9eb99def90f231ddd34e935578a295886eab016692746aba7202f02234bf5f9b4e36d0e
-Description: PopcornOS's own scripts and settings
- The keys for volume and brightness, the session start, the Wi-Fi and power
- tuning, diagnostics, the PopcornOS update repository and its key, and the
- defaults for new accounts - kept up to date over the air.
-
-Package: popcorn-base
-Architecture: all
 Version: 1.0.0+base31
 Priority: optional
 Section: misc
@@ -147,22 +129,23 @@ Description: PopcornOS's own scripts and settings
  tuning, diagnostics, the PopcornOS update repository and its key, and the
  defaults for new accounts - kept up to date over the air.
 
-Package: popcorn-os
-Architecture: amd64
-Version: 0.1.0+build27
+Package: popcorn-base
+Architecture: all
+Version: 1.0.0+base35
 Priority: optional
-Section: x11
-Maintainer: popcorn
-Installed-Size: 9069
-Depends: libgtk-layer-shell0, libgtk-session-lock0, grim, wl-clipboard, libwebkit2gtk-4.1-0, libgtk-3-0, popcorn-base
-Filename: pool/main/popcorn-os_0.1.0+build27_amd64.deb
-Size: 3436080
-MD5sum: 74263c54613592bb1bdc1fce291bdc22
-SHA1: 448308278fdcea05e8e989027e0131c1e3fd4f73
-SHA256: 79c58806c654c7f482038d746076cf9f70447b2da49e4442a41a4d8fb9e049f2
-SHA512: a1dac7882cff2deb8070e12359b5b6847e4046f5191c41316da89adb13fa5ffde531f38f8b5088e98f9fba6815f47cc117e36e3de3cfffa6931fe56f6e09d57c
-Description: The PopcornOS desktop shell
- (none)
+Section: misc
+Maintainer: PopcornOS <MTB-Studios@users.noreply.github.com>
+Depends: python3, systemd, mate-polkit, appstream, systemd-timesyncd, python3-hivex, waydroid (>= 1.6.3), python3-pyclip, popdroid-home, popdroid-root
+Filename: pool/main/popcorn-base_1.0.0+base35_all.deb
+Size: 33734
+MD5sum: 98cf5d9b270382efccebc37cd5cb6081
+SHA1: 46f2ea5075c6557059df887531de86752940ef29
+SHA256: a95f59068f5a13a13b49e451d8ffe9fcbf06fbf54f7d084a0ddf555b96e20e08
+SHA512: 7c6a0cce5d49c6881002fe030d6a0751f73d312a051b34e2672bf5137351aa75d00f6ef5eb2d7cc4c97891d4badb37ccfffa3c1504977ccecd81047ab7c5aabc
+Description: PopcornOS's own scripts and settings
+ The keys for volume and brightness, the session start, the Wi-Fi and power
+ tuning, diagnostics, the PopcornOS update repository and its key, and the
+ defaults for new accounts - kept up to date over the air.
 
 Package: popcorn-os
 Architecture: amd64
@@ -195,6 +178,23 @@ MD5sum: 00e44543e53f86ebf8901192b3cf18ca
 SHA1: 6aab902a9b768198bfb8a4113675d16d6312d649
 SHA256: 011450a927418cb83ceee39ac66f72bc64221ec30d098090a9eba37cda0d1d24
 SHA512: 82ec8180e4b36b8b1f66127417a03860f7d1c9fe65e14a59961bed58f03c26780e4a8239d87f3dbccdaf8728f666d02487ecd53b7526213e5a2919a3f80fb1dd
+Description: The PopcornOS desktop shell
+ (none)
+
+Package: popcorn-os
+Architecture: amd64
+Version: 0.1.0+build32
+Priority: optional
+Section: x11
+Maintainer: popcorn
+Installed-Size: 9101
+Depends: libgtk-layer-shell0, libgtk-session-lock0, grim, wl-clipboard, libwebkit2gtk-4.1-0, libgtk-3-0, popcorn-base
+Filename: pool/main/popcorn-os_0.1.0+build32_amd64.deb
+Size: 3444912
+MD5sum: 43a39b8725410cf4de1f6149d527b654
+SHA1: 054509cd3e85ad250fca356693db45326768c936
+SHA256: 4e598825a3e1edc28d51dcb2d344f9a2d46d79c69bb1cb224a69965aca71c689
+SHA512: cff6c538efc930993a363fbaff6b752b1a06da3353f8d3da1da5835ce6184ef95f700c0f289a1d88b6864917b4a79c8ee6e186481282a9315e5e35da4eda1994
 Description: The PopcornOS desktop shell
  (none)
 
