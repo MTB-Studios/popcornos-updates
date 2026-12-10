@@ -95,24 +95,6 @@ Description: Library of glib utilities
 
 Package: popcorn-base
 Architecture: all
-Version: 1.0.0+base27
-Priority: optional
-Section: misc
-Maintainer: PopcornOS <MTB-Studios@users.noreply.github.com>
-Depends: python3, systemd, mate-polkit, appstream, systemd-timesyncd, python3-hivex, waydroid (>= 1.6.3), python3-pyclip, popdroid-home
-Filename: pool/main/popcorn-base_1.0.0+base27_all.deb
-Size: 31654
-MD5sum: 3612cee094af5176c865ccf7ffec07be
-SHA1: 8db9eb35cf968f0db9cb2750fbc04fee01462b45
-SHA256: d4af72076ff9fe16664a225083e6ed97fc7b962c8dce5210908c941fbe2ba85b
-SHA512: 0f9e856842579b5fbb02d372c915d19d1dce9351d0020280ae99bb25652b8f1ed708f94aae10abe1e8d6a13da2a8812b86a49a045e04239c9142bdb548fbc1af
-Description: PopcornOS's own scripts and settings
- The keys for volume and brightness, the session start, the Wi-Fi and power
- tuning, diagnostics, the PopcornOS update repository and its key, and the
- defaults for new accounts - kept up to date over the air.
-
-Package: popcorn-base
-Architecture: all
 Version: 1.0.0+base29
 Priority: optional
 Section: misc
@@ -142,6 +124,24 @@ MD5sum: 55a318aa204d3301a4085630b5e5a454
 SHA1: 0c240d1d060a7bb95b4c65fa49ff93f838cd9702
 SHA256: 056db3fb2491f40477a6371d0a6aa12a3dc53718f4f3eec74b7e8063f62a8e30
 SHA512: 6c7b28926fa3b24ffcd3558651dc7e51e32765f61ba10eada9f613bdb9eb99def90f231ddd34e935578a295886eab016692746aba7202f02234bf5f9b4e36d0e
+Description: PopcornOS's own scripts and settings
+ The keys for volume and brightness, the session start, the Wi-Fi and power
+ tuning, diagnostics, the PopcornOS update repository and its key, and the
+ defaults for new accounts - kept up to date over the air.
+
+Package: popcorn-base
+Architecture: all
+Version: 1.0.0+base31
+Priority: optional
+Section: misc
+Maintainer: PopcornOS <MTB-Studios@users.noreply.github.com>
+Depends: python3, systemd, mate-polkit, appstream, systemd-timesyncd, python3-hivex, waydroid (>= 1.6.3), python3-pyclip, popdroid-home
+Filename: pool/main/popcorn-base_1.0.0+base31_all.deb
+Size: 32490
+MD5sum: 43d45888c23104d371af34e1def683e1
+SHA1: b3b5de9cbff5b3ad2352f5ab3b6231675e381e02
+SHA256: ac49790e0ec2295afa092be10eedb258f479635681d9c69d6dfb8f6704d892bf
+SHA512: c451fa59d0afb69955faf0be054fbe19973f4468e2caee972a85cd83e219ac296df0de7dfb60ec1731a00a78d430697ffca9f69b0a561a29095ce9c4c65fc524
 Description: PopcornOS's own scripts and settings
  The keys for volume and brightness, the session start, the Wi-Fi and power
  tuning, diagnostics, the PopcornOS update repository and its key, and the
