@@ -95,24 +95,6 @@ Description: Library of glib utilities
 
 Package: popcorn-base
 Architecture: all
-Version: 1.0.0+base29
-Priority: optional
-Section: misc
-Maintainer: PopcornOS <MTB-Studios@users.noreply.github.com>
-Depends: python3, systemd, mate-polkit, appstream, systemd-timesyncd, python3-hivex, waydroid (>= 1.6.3), python3-pyclip, popdroid-home
-Filename: pool/main/popcorn-base_1.0.0+base29_all.deb
-Size: 32054
-MD5sum: d6329e4fd480e9bbe2da89cf420c9903
-SHA1: e4e6a295f598eb5c83a2bcfab01fe3d4f7d4ed62
-SHA256: 3f2eb8c555025402f799d60e2cbabf338b6ef72f36b69a72ad5582b1dba2c0a4
-SHA512: ac0dbf06e7af927e24e809ea346fd1592d687a8f1a3b68b71a6ebc5026c98d2e183831bf48d06a7002a28a6598b2b2471be8d8a581f4febf3768df0283b50885
-Description: PopcornOS's own scripts and settings
- The keys for volume and brightness, the session start, the Wi-Fi and power
- tuning, diagnostics, the PopcornOS update repository and its key, and the
- defaults for new accounts - kept up to date over the air.
-
-Package: popcorn-base
-Architecture: all
 Version: 1.0.0+base30
 Priority: optional
 Section: misc
@@ -147,22 +129,23 @@ Description: PopcornOS's own scripts and settings
  tuning, diagnostics, the PopcornOS update repository and its key, and the
  defaults for new accounts - kept up to date over the air.
 
-Package: popcorn-os
-Architecture: amd64
-Version: 0.1.0+build24
+Package: popcorn-base
+Architecture: all
+Version: 1.0.0+base33
 Priority: optional
-Section: x11
-Maintainer: popcorn
-Installed-Size: 9034
-Depends: libgtk-layer-shell0, libgtk-session-lock0, grim, wl-clipboard, libwebkit2gtk-4.1-0, libgtk-3-0, popcorn-base
-Filename: pool/main/popcorn-os_0.1.0+build24_amd64.deb
-Size: 3430850
-MD5sum: ffee7a3aca58cfe1a2cbff923c743437
-SHA1: d9f4c7e3adaf0115f95f2fb21b0edad90390f292
-SHA256: 67410d6fbb69aa8d461a526f21ee4a47114b4629ed1b4f3bee4960d6e0769ef8
-SHA512: d13fc4b6a1e89d8269a40a5a30335e9f1637d5245a1efbcd93bde94e5bdae680008970c8a9f1fa0d2f7b3fbb0a6bf88168471809f1db2924ca334016135582cf
-Description: The PopcornOS desktop shell
- (none)
+Section: misc
+Maintainer: PopcornOS <MTB-Studios@users.noreply.github.com>
+Depends: python3, systemd, mate-polkit, appstream, systemd-timesyncd, python3-hivex, waydroid (>= 1.6.3), python3-pyclip, popdroid-home, popdroid-root
+Filename: pool/main/popcorn-base_1.0.0+base33_all.deb
+Size: 33052
+MD5sum: 2c3e3306497c0ebda99bfd16aedf6a95
+SHA1: bafac29d2bfdd8451baceb2dc91b2f74156215f0
+SHA256: 60759f3691b8d701465e262cc59544cfc8d0e733bf03f5e0a185581f81ea421c
+SHA512: 94d2e8c8a80c0e00827608be552a9401f003ef9f9353b0030fe35b11fdc3ce45f1c56318653d28f30040bf8cafb4d0bbba4bdb60722db28cf64d4558fdf4c8e6
+Description: PopcornOS's own scripts and settings
+ The keys for volume and brightness, the session start, the Wi-Fi and power
+ tuning, diagnostics, the PopcornOS update repository and its key, and the
+ defaults for new accounts - kept up to date over the air.
 
 Package: popcorn-os
 Architecture: amd64
@@ -198,6 +181,23 @@ SHA512: 9e1f7a8cf6363da45fa413a144f190d0509760fa3fa9434884f060b2b518b90100f3a83f
 Description: The PopcornOS desktop shell
  (none)
 
+Package: popcorn-os
+Architecture: amd64
+Version: 0.1.0+build31
+Priority: optional
+Section: x11
+Maintainer: popcorn
+Installed-Size: 9079
+Depends: libgtk-layer-shell0, libgtk-session-lock0, grim, wl-clipboard, libwebkit2gtk-4.1-0, libgtk-3-0, popcorn-base
+Filename: pool/main/popcorn-os_0.1.0+build31_amd64.deb
+Size: 3438678
+MD5sum: 00e44543e53f86ebf8901192b3cf18ca
+SHA1: 6aab902a9b768198bfb8a4113675d16d6312d649
+SHA256: 011450a927418cb83ceee39ac66f72bc64221ec30d098090a9eba37cda0d1d24
+SHA512: 82ec8180e4b36b8b1f66127417a03860f7d1c9fe65e14a59961bed58f03c26780e4a8239d87f3dbccdaf8728f666d02487ecd53b7526213e5a2919a3f80fb1dd
+Description: The PopcornOS desktop shell
+ (none)
+
 Package: popdroid-home
 Architecture: all
 Version: 1.0.0
@@ -214,6 +214,24 @@ SHA512: 84d4f44ca53197680b8bb064ed0cbcb7006801237f3827f7085db2f60ab5bb34d38df5e4
 Description: PopDroid's Android home screen: the PopcornOS desktop
  Takes Android's home role without showing anything, so Android's own
  launcher never runs and Android apps live on the PopcornOS desktop.
+
+Package: popdroid-root
+Architecture: all
+Version: 31.1-1popcorn1
+Priority: optional
+Section: misc
+Maintainer: PopcornOS <MTB-Studios@users.noreply.github.com>
+Depends: popdroid-home
+Filename: pool/main/popdroid-root_31.1-1popcorn1_all.deb
+Size: 11730822
+MD5sum: 1809c6c479845f209f92260b3b8c15ff
+SHA1: 2f5111244f26bbae7a41bb3f8e957f87c539d3e0
+SHA256: 41c7099177169d627343b6672d12af81801c875e09b378ff8b4a9f3b739be349
+SHA512: d11e1e631a2a1fb89beb866befc042a57d4d9ce99fb98dd792e59e78a9e2f6cb3d53dd6c95aea9a0087580a8dceb89a1ccbc73e5e0ac72fbea15b35b63236d30
+Description: root for PopDroid's Android (official Magisk), off until switched on
+ Settings → PopDroid → Root access puts Magisk into Android (Waydroid's
+ overlay) and installs the Magisk app, where you allow root per app
+ (Superuser).
 
 Package: python3-gbinder
 Architecture: amd64
